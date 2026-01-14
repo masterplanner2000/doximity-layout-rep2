@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  
+  main {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  aside {
+    flex: 1;
+    background: #eee;
+    padding: 16px;
+  }
+  
+  section {
+    flex: 2;
+    background: #ddd;
+    padding: 16px;
+  }
