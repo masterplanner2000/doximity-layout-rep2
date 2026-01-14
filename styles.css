@@ -1,22 +1,262 @@
-body {
+/* =========================
+   Base + Page Background
+   ========================= */
+   body {
     margin: 0;
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    background: #f2f2f2;
   }
   
+  /* =========================
+     Layout Container
+     ========================= */
   main {
+    max-width: 1100px;
+    margin: 32px auto;
+    padding: 16px;
     display: flex;
     gap: 16px;
-    padding: 16px;
   }
   
+  /* =========================
+     Sidebars (Card Surfaces)
+     ========================= */
   aside {
     flex: 1;
-    background: #eee;
+    background: #ffffff;
     padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0px 1px 5px 0px #3C3C432E;
   }
   
+  /* Vertical rhythm inside sidebars */
+  aside > * + * {
+    margin-top: 12px;
+  }
+  
+  /* =========================
+     Center Column (Layout Only)
+     ========================= */
   section {
     flex: 2;
-    background: #ddd;
-    padding: 16px;
+  }
+  
+  /* =========================
+     Center Cards
+     ========================= */
+  section div {
+    min-height: 140px;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  
+    box-shadow: 0px 1px 5px 0px #3C3C432E;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+  }
+  
+  section div:last-child {
+    margin-bottom: 0;
+  }
+  
+  /* =========================
+     Typography
+     ========================= */
+  
+  /* Section headers */
+  h2 {
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1;
+    letter-spacing: 0;
+    margin: 0;
+  }
+  
+  /* Body text */
+  p {
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+  
+  /* =========================
+     Primary Button
+     ========================= */
+  button {
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: none;
+  
+    background: #2563eb;
+    color: #ffffff;
+  
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #1d4ed8;
+  }
+  
+  button:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+  
+  /* =========================
+     Right Sidebar Overrides
+     ========================= */
+  .layout__right {
+    padding: 10px;
+  }
+  
+  /* =========================
+     Dropdown (Native details/summary)
+     ========================= */
+  details {
+    position: relative;
+  }
+  
+  summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: #f1f3f5;
+    border: 1px solid #d1d5db;
+  
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  
+  details[open] summary {
+    background: #e5e7eb;
+  }
+  
+  /* Dropdown menu */
+  details ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    margin-top: 6px;
+  
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 8px 0;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+  }
+  
+  details ul li {
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  
+  details ul li:hover {
+    background: #f5f6f7;
+  }
+  
+  /* Dropdown caret */
+  .dropdown-caret {
+    width: 12px;
+    height: 12px;
+    margin-left: auto;
+    transition: transform 0.15s ease;
+  }
+  
+  details[open] .dropdown-caret {
+    transform: rotate(180deg);
+  }
+  
+  /* =========================
+     User List (Right Sidebar)
+     ========================= */
+/* =========================
+   User List (Right Sidebar)
+   ========================= */
+   .user-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .user-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .user-row:hover {
+    background: #f9fafb;
+  }
+  
+  .user-row__avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  
+  .user-row__text {
+    min-width: 0;
+  }
+  
+  .user-row__name {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  
+  .user-row__meta {
+    display: block;
+    font-size: 13px;
+    color: #585858;
+    line-height: 1.2;
+  }
+  
+  .user-row__action {
+    margin-left: auto;
+    width: 20px;
+    height: 20px;
+    opacity: 0.8;
+  }
+  
+  .user-row:hover .user-row__action {
+    opacity: 1;
+  }
+  
+  
+  /* =========================
+     Responsive
+     ========================= */
+  @media (max-width: 768px) {
+    main {
+      flex-direction: column;
+    }
   }

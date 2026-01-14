@@ -8,9 +8,101 @@
   </head>
   <body>
     <main>
-      <aside>Left sidebar</aside>
-      <section>Main content</section>
-      <aside>Right sidebar</aside>
+      <!-- Left sidebar -->
+      <aside>
+        <h2>Hello World</h2>
+        <p>This is some supporting text for the left sidebar.</p>
+
+        <button type="button">Let’s Go</button>
+
+        <details>
+          <summary>
+            Option 1
+            <img
+              class="dropdown-caret"
+              src="https://assets.doxcdn.com/image/upload/fl_sanitize/v1/icons/icon-arrow-down.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </summary>
+          <ul class="dropdown-menu">
+            <li>Option 2</li>
+            <li>Option 3</li>
+          </ul>
+        </details>
+      </aside>
+
+      <!-- Center cards -->
+      <section>
+        <div>Card 1</div>
+        <div>Card 2</div>
+        <div>Card 3</div>
+      </section>
+
+      <!-- Right sidebar -->
+      <aside class="layout__right">
+        <h2>This is a List</h2>
+        <p>This is some regular text</p>
+      
+        <ul class="user-list" aria-label="People">
+          <li class="user-row">
+            <img
+              class="user-row__avatar"
+              src="https://assets.doxcdn.com/image/upload/fl_sanitize/illustrations/empty-states/empty-state-avatar-alt.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <div class="user-row__text">
+              <strong class="user-row__name">John Stevens</strong>
+              <span class="user-row__meta">San Francisco, CA</span>
+            </div>
+            <img
+              class="user-row__action"
+              src="https://assets.doxcdn.com/image/upload/fl_sanitize/icons/icon-plus.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </li>
+      
+          <li class="user-row">
+            <img
+              class="user-row__avatar"
+              src="https://assets.doxcdn.com/image/upload/fl_sanitize/illustrations/empty-states/empty-state-avatar-alt.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <div class="user-row__text">
+              <strong class="user-row__name">Laura Thomas</strong>
+              <span class="user-row__meta">Oakland, CA</span>
+            </div>
+            <img
+              class="user-row__action"
+              src="https://assets.doxcdn.com/image/upload/fl_sanitize/icons/icon-plus.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </li>
+      
+          <li class="user-row">
+            <img
+              class="user-row__avatar"
+              src="https://assets.doxcdn.com/image/upload/fl_sanitize/illustrations/empty-states/empty-state-avatar-alt.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <div class="user-row__text">
+              <strong class="user-row__name">Janet Wilson</strong>
+              <span class="user-row__meta">Santa Clara, CA</span>
+            </div>
+            <img
+              class="user-row__action"
+              src="https://assets.doxcdn.com/image/upload/fl_sanitize/icons/icon-plus.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </li>
+        </ul>
+      </aside>
     </main>
   </body>
 </html>
